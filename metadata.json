@@ -1,0 +1,7 @@
+{
+  "name": "YEP Material Log 1.2 (minor bugs)",
+  "description": "A comprehensive Material Design job and logistics management system for workers and administrators with AI-powered PDF parsing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

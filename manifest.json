@@ -1,0 +1,17 @@
+
+{
+  "name": "YEP Material Log",
+  "short_name": "YEP Materials",
+  "description": "Logistics management for construction workers.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FDFCFB",
+  "theme_color": "#C62828",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1063/1063376.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
